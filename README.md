@@ -18,18 +18,18 @@ This project was created on Code.org's JavaLab platform using the built-in Neigh
 
 ## Output:
 
-< Put sketch / Final image here >
+![the output of my asphalt project](SolarSystem.png)
 
 ## Reflection
 
 1. Describe your project.
 
-   - Write your response here...
+   - The painter moves around to paint the space including th sun, the moon, and the earth.
 
 2. What are two things about your project that you are proud of?
 
-   - Write your response here...
+   I was proud of being able to fit so many things in such a small space.
 
 3. Describe something you would improve or do differently if you had an opportunity to change something about your project.
 
-   - Write your response here...
+   - I would have made the fram bigger to fit more of the sun or even other planets
